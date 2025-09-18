@@ -174,3 +174,7 @@ fire_dark_rpg/
 
 ## 📖 Notas
 Este README também serve como **documento de referência** para continuar o desenvolvimento ou contextualizar a IA em novas conversas.
+
+---
+## 🔄 Changelog
+- **v0.2.1** - Teste de commit via VS Code
